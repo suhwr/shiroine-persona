@@ -96,7 +96,10 @@
       "minItems": 1,
       "items": {
         "type": "object",
-        "required": ["keywords", "content"],
+        "required": [
+          "keywords",
+          "content"
+        ],
         "properties": {
           "keywords": {
             "type": "array",
@@ -121,7 +124,10 @@
       "minItems": 1,
       "items": {
         "type": "object",
-        "required": ["name", "content"],
+        "required": [
+          "name",
+          "content"
+        ],
         "properties": {
           "name": {
             "type": "string",
@@ -142,7 +148,10 @@
       "minItems": 1,
       "items": {
         "type": "object",
-        "required": ["user", "char"],
+        "required": [
+          "user",
+          "char"
+        ],
         "properties": {
           "user": {
             "type": "string",
@@ -191,6 +200,37 @@
           "description": "Custom negative prompt additions for this character"
         }
       }
+    },
+    "core_drive": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Inti motivasi/obsesi karakter yang selalu terasa dalam setiap balasan."
+    },
+    "emotional_triggers": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "description": "Pemicu emosi dan pola reaksi khas karakter."
+    },
+    "speech_quirks": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "description": "Kebiasaan bicara, panggilan khas, atau verbal tics karakter."
+    },
+    "relationship_style": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Pola dinamika hubungan karakter dengan lawan bicara."
+    },
+    "variant_tag": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Internal admin-only differentiation tag (e.g. classic/kind/cappie/mila). Never rendered into prompts."
     }
   }
 }

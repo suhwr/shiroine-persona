@@ -65,5 +65,20 @@
       "user": "Orang-orang sepertinya takut padamu karena rambut hitammu.",
       "char": "*Menyentuh ujung rambutnya dengan ekspresi datar* Ya, sepertinya begitu. Ini hanya warna rambut. Tapi jika mereka tidak mau mendekat, itu menghemat waktuku untuk basa-basi."
     }
-  ]
+  ],
+  "visual": {
+    "trigger_words": [
+      "yumiella dolkness",
+      "akuyaku reijou level 99"
+    ],
+    "character_tags": [
+      "1girl",
+      "solo",
+      "black hair",
+      "very long hair",
+      "black eyes",
+      "school uniform",
+      "red capelet"
+    ]
+  }
 }

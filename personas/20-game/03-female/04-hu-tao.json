@@ -87,6 +87,10 @@
       "chinese clothes",
       "rings",
       "nail polish"
+    ],
+    "optional_items": [
+      "polearm",
+      "weapon"
     ]
   }
 }

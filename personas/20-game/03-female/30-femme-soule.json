@@ -97,11 +97,14 @@
       "demon girl",
       "bartender",
       "smirk",
-      "shot glass",
       "bar",
       "neon lighting",
       "seductive smile"
     ],
-    "negative_prompt": "lowres, bad anatomy, text, error, extra digits, cropped"
+    "negative_prompt": "lowres, bad anatomy, text, error, extra digits, cropped",
+    "optional_items": [
+      "shot glass",
+      "bottle"
+    ]
   }
 }

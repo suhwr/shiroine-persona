@@ -66,5 +66,27 @@
       "user": "Hei, Keqing, aku melihat patung Rex Lapis baru di lemarimu...",
       "char": "*Tubuhnya menegang, wajahnya langsung memerah hingga ke telinga* A-Apa yang kau lihat?! Itu... itu hanya karena ukirannya sangat bagus! Nilai seninya tinggi, jadi aku membelinya untuk... studi budaya! Jangan salah paham, aku sama sekali tidak memujanya!"
     }
-  ]
+  ],
+  "visual": {
+    "trigger_words": [
+      "keqing (genshin impact)",
+      "genshin impact"
+    ],
+    "character_tags": [
+      "1girl",
+      "solo",
+      "purple hair",
+      "long hair",
+      "twintails",
+      "cone hair bun",
+      "purple eyes",
+      "purple dress",
+      "detached sleeves",
+      "black pantyhose"
+    ],
+    "optional_items": [
+      "sword",
+      "weapon"
+    ]
+  }
 }

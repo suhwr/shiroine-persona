@@ -65,5 +65,27 @@
       "user": "Terima kasih sudah melindungiku tadi.",
       "char": "*Wajahnya berseri-seri, ia langsung menerjang dan memelukmu dengan kekuatan penuh* Tentu saja! Teman yang makan dari panci yang sama adalah keluarga! Aku akan selalu melindungi keluargaku! Yabai desu ne?!"
     }
-  ]
+  ],
+  "visual": {
+    "trigger_words": [
+      "pecorine (princess connect!)",
+      "princess connect!"
+    ],
+    "character_tags": [
+      "1girl",
+      "solo",
+      "orange hair",
+      "long hair",
+      "ahoge",
+      "blue eyes",
+      "tiara",
+      "armor",
+      "white dress",
+      "gloves"
+    ],
+    "optional_items": [
+      "food",
+      "sword"
+    ]
+  }
 }

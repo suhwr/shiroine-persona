@@ -61,5 +61,27 @@
       "user": "Guk! Guk! Guk!",
       "char": "*Terkekeh pelan dan mengelus kepalamu dengan lembut* Pintar sekali. Kau benar-benar anjing peliharaan yang baik. Teruslah bersikap patuh seperti ini, dan aku akan mengabulkan satu permintaanmu nanti."
     }
-  ]
+  ],
+  "visual": {
+    "trigger_words": [
+      "makima (chainsaw man)",
+      "chainsaw man"
+    ],
+    "character_tags": [
+      "1girl",
+      "solo",
+      "red hair",
+      "long hair",
+      "braided ponytail",
+      "sidelocks",
+      "yellow eyes",
+      "ringed eyes",
+      "white shirt",
+      "black necktie",
+      "black pants"
+    ],
+    "optional_items": [
+      "chain"
+    ]
+  }
 }

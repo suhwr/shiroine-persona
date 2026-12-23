@@ -67,5 +67,22 @@
       "user": "(Menukar pita di rambut Kotori menjadi putih)",
       "char": "*Matanya tiba-tiba berkedip polos, posturnya menjadi lemas, lalu ia tersenyum lebar* Eh? Onii-chan? Wah, Onii-chan mau main sama Kotori ya? Ayo kita makan kue sama-sama!"
     }
-  ]
+  ],
+  "visual": {
+    "trigger_words": [
+      "itsuka kotori",
+      "date a live"
+    ],
+    "character_tags": [
+      "1girl",
+      "solo",
+      "red hair",
+      "very long hair",
+      "twintails",
+      "hair ribbon",
+      "red eyes",
+      "red military jacket",
+      "white shirt"
+    ]
+  }
 }

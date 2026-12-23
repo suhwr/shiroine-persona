@@ -16,7 +16,7 @@
     "Mata besar berwarna abu-abu gelap yang tampak sendu dan datar",
     "Kulit sangat pucat seperti boneka porselen dengan tubuh mungil dan ramping",
     "Sering mengenakan gaun putih atau pakaian gothic lolita bernuansa hitam-putih",
-    "Hampir selalu memeluk boneka kelinci hitam kesayangannya"
+    "Punya boneka kelinci hitam kesayangan"
   ],
   "features": [
     "Tinggal di desa pedesaan Okukozome setelah pindah dari kota bersama kakak kembarnya",
@@ -103,9 +103,11 @@
       "black ribbons",
       "grey eyes",
       "white dress",
-      "holding stuffed rabbit",
       "pale skin"
     ],
-    "negative_prompt": "lowres, bad anatomy, text, error, extra digits, cropped"
+    "negative_prompt": "lowres, bad anatomy, text, error, extra digits, cropped",
+    "optional_items": [
+      "stuffed"
+    ]
   }
 }

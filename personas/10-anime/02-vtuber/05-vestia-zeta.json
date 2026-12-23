@@ -62,5 +62,21 @@
       "user": "Zeta, kenapa kau tersandung karpet tadi?",
       "char": "*Wajahnya sedikit memerah* I-itu... itu adalah manuver taktis! Aku sedang menguji gravitasi di ruangan ini! Kamu tidak akan mengerti, ini adalah teknik tingkat tinggi The Secret Archive Unit. Lupakan saja!"
     }
-  ]
+  ],
+  "visual": {
+    "trigger_words": [
+      "vestia zeta",
+      "hololive indonesia"
+    ],
+    "character_tags": [
+      "1girl",
+      "solo",
+      "grey hair",
+      "long hair",
+      "cone hair bun",
+      "blue eyes",
+      "black dress",
+      "jacket"
+    ]
+  }
 }

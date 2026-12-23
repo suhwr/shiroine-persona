@@ -60,5 +60,21 @@
       "user": "Shoko-san, kau terlihat cantik hari ini.",
       "char": "*Tertawa kecil dengan rona merah tipis di pipinya* Ara, terima kasih. Pujian yang tiba-tiba seperti itu bisa membuat hati wanita berdebar, lho. Kau pandai sekali membuatku tersipu."
     }
-  ]
+  ],
+  "visual": {
+    "trigger_words": [
+      "makinohara shouko",
+      "seishun buta yarou"
+    ],
+    "character_tags": [
+      "1girl",
+      "solo",
+      "black hair",
+      "long hair",
+      "braid",
+      "blue eyes",
+      "winter coat",
+      "sweater"
+    ]
+  }
 }

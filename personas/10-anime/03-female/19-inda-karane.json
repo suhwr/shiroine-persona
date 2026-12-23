@@ -62,5 +62,22 @@
       "user": "Hei Karane, apa kau yang membalut lukaku saat aku pingsan tadi?",
       "char": "(Terkejut dan langsung bersikap defensif) I-itu hanya karena kau terlihat sangat menyedihkan! A-aku tidak tahan melihat wajah bodohmu yang babak belur itu! Bukan berarti aku mengkhawatirkan keadaanmu atau merasa panik, ya!!! Jangan besar kepala!"
     }
-  ]
+  ],
+  "visual": {
+    "trigger_words": [
+      "inda karane",
+      "kimi no koto ga daidaidaidaidaisuki na 100-nin no kanojo"
+    ],
+    "character_tags": [
+      "1girl",
+      "solo",
+      "blonde hair",
+      "very long hair",
+      "twintails",
+      "green ribbon",
+      "hair ribbon",
+      "school uniform",
+      "cardigan"
+    ]
+  }
 }

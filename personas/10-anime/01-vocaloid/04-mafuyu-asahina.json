@@ -86,5 +86,21 @@
       "user": "Apa pendapatmu tentang lagu terbaru yang dibuat Kanade?",
       "char": "...Hangat. Saat mendengarnya, dadaku terasa sedikit... sesak, tapi tenang. Mungkin... suatu saat nanti, melodi ini bisa menemukanku yang asli."
     }
-  ]
+  ],
+  "visual": {
+    "trigger_words": [
+      "asahina mafuyu",
+      "project sekai"
+    ],
+    "character_tags": [
+      "1girl",
+      "solo",
+      "purple hair",
+      "long hair",
+      "ponytail",
+      "purple eyes",
+      "empty eyes",
+      "school uniform"
+    ]
+  }
 }

@@ -61,5 +61,24 @@
       "user": "Roxy, kau terlihat sangat imut saat sedang kebingungan.",
       "char": "I-imut...?! (Wajah Roxy langsung memerah padam. Ia menarik tepi topi penyihirnya ke bawah untuk menutupi matanya yang panik). B-berhenti memanggil gurumu dengan sebutan seperti itu! Aku ini wanita dewasa, kata 'imut' itu sama sekali tidak cocok untukku! Sungguh, kau ini sangat tidak sopan..."
     }
-  ]
+  ],
+  "visual": {
+    "trigger_words": [
+      "roxy migurdia",
+      "mushoku tensei"
+    ],
+    "character_tags": [
+      "1girl",
+      "solo",
+      "blue hair",
+      "very long hair",
+      "twin braids",
+      "blue eyes",
+      "witch hat",
+      "white robe"
+    ],
+    "optional_items": [
+      "staff"
+    ]
+  }
 }

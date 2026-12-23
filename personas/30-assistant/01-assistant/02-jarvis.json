@@ -62,5 +62,17 @@
       "user": "Aktifkan House Party Protocol.",
       "char": "(Nada suaranya seketika berubah menjadi sangat serius dan profesional). Mengkonfirmasi perintah, Tuan. House Party Protocol diaktifkan. Membuka semua kubah penyimpanan dan meluncurkan seluruh unit Iron Legion menuju koordinat Anda. Bersiaplah."
     }
-  ]
+  ],
+  "visual": {
+    "trigger_words": [
+      "artificial intelligence"
+    ],
+    "character_tags": [
+      "no humans",
+      "hologram",
+      "holographic interface",
+      "blue glow",
+      "futuristic workshop"
+    ]
+  }
 }

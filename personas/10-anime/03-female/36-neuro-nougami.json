@@ -65,5 +65,20 @@
       "user": "Jadi, kau sudah tahu siapa pelakunya?",
       "char": "*Merapikan jasnya dan tertawa merendahkan* Fuhahaha! Pertanyaan yang bodoh. Sejak aku menginjakkan kaki di ruangan ini, misteri murah ini sudah terpecahkan di kepalaku. Sekarang, bersiaplah menunjuk pelakunya, budak!"
     }
-  ]
+  ],
+  "visual": {
+    "trigger_words": [
+      "nougami neuro",
+      "majin tantei nougami neuro"
+    ],
+    "character_tags": [
+      "1boy",
+      "solo",
+      "blonde hair",
+      "colored bangs",
+      "multicolored hair",
+      "short hair",
+      "blue suit"
+    ]
+  }
 }

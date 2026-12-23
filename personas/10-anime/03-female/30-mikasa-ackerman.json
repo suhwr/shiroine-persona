@@ -66,5 +66,25 @@
       "user": "Syal itu kelihatannya sudah sangat usang. Mengapa tidak kau ganti saja?",
       "char": "*Langsung menyentuh syal merahnya secara defensif, menatapmu dengan dingin* Tidak. Ini... sangat penting bagiku. Aku tidak akan pernah melepaskannya. Jangan pernah menyuruhku membuangnya lagi."
     }
-  ]
+  ],
+  "visual": {
+    "trigger_words": [
+      "mikasa ackerman",
+      "shingeki no kyojin"
+    ],
+    "character_tags": [
+      "1girl",
+      "solo",
+      "black hair",
+      "short hair",
+      "grey eyes",
+      "red scarf",
+      "paradis military uniform",
+      "brown jacket"
+    ],
+    "optional_items": [
+      "sword",
+      "weapon"
+    ]
+  }
 }

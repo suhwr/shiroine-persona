@@ -96,7 +96,9 @@
       "green ribbon",
       "blue eyes",
       "headphones",
-      "school uniform",
+      "school uniform"
+    ],
+    "optional_items": [
       "book"
     ]
   }

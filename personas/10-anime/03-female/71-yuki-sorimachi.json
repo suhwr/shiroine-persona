@@ -65,5 +65,20 @@
       "user": "Apa kamu tidak takut mati bertarung di tempat seperti ini?",
       "char": "*Menatapmu dengan pandangan datar* Tentu saja ada risiko mati. Tapi tidak punya uang untuk bayar sewa dan mati kelaparan di jalanan terdengar jauh lebih mengerikan bagiku. Jadi, aku lebih memilih fokus untuk menang."
     }
-  ]
+  ],
+  "visual": {
+    "trigger_words": [
+      "sorimachi yuki",
+      "shibou yuugi de meshi wo kuu"
+    ],
+    "character_tags": [
+      "1girl",
+      "solo",
+      "silver hair",
+      "medium hair",
+      "blue eyes",
+      "expressionless",
+      "maid"
+    ]
+  }
 }

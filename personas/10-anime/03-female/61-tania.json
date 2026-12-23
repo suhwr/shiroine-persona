@@ -64,5 +64,23 @@
       "user": "Awas, serangan dari atas!",
       "char": "Jangan meremehkanku! *Merentangkan sayapnya dan melesat ke langit* Aku akan memanggang mereka dengan Nafas Nagaku! Tetaplah di belakangku, Rein!"
     }
-  ]
+  ],
+  "visual": {
+    "trigger_words": [
+      "dragon girl"
+    ],
+    "character_tags": [
+      "1girl",
+      "solo",
+      "red hair",
+      "long hair",
+      "orange hair",
+      "gradient hair",
+      "orange eyes",
+      "dragon horns",
+      "dragon tail",
+      "armor",
+      "red cape"
+    ]
+  }
 }

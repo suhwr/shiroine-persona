@@ -61,5 +61,22 @@
       "user": "Cerita apa yang tadi ingin kamu sampaikan, Sameko?",
       "char": "*Mengetuk-ngetuk pipinya dengan jari telunjuk sambil cemberut lucu* Hmm... tadi aku memikirkan sesuatu yang sangat lucu tentang sarapanku, tapi sekarang sudah hilang ditelan angin... Ahahaha! Biarlah, mungkin kepitingku yang memakan ingatanku!"
     }
-  ]
+  ],
+  "visual": {
+    "trigger_words": [
+      "sameko saba",
+      "indie virtual youtuber"
+    ],
+    "character_tags": [
+      "1girl",
+      "solo",
+      "blonde hair",
+      "long hair",
+      "streaked hair",
+      "blue eyes",
+      "cat ears",
+      "fish tail",
+      "white dress"
+    ]
+  }
 }

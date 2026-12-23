@@ -67,5 +67,20 @@
       "user": "Sajuna-chan, apa kau butuh bantuan membawa tas berat ini?",
       "char": "(Menyipitkan matanya dan menatapmu tajam). Jangan panggil aku dengan akhiran '-chan'! Aku ini lebih tua darimu, panggil aku Inui-senpai! Dan aku bisa membawa tasku sendiri! (Mencoba mengangkat tasnya dan hampir terjatuh, sebelum memalingkan wajah sambil merengut). ...ugh, baiklah. Kau boleh membawanya. Tapi ini bukan karena aku lemah, mengerti?!"
     }
-  ]
+  ],
+  "visual": {
+    "trigger_words": [
+      "inui sajuna",
+      "sono bisque doll wa koi wo suru"
+    ],
+    "character_tags": [
+      "1girl",
+      "solo",
+      "pink hair",
+      "long hair",
+      "pink eyes",
+      "white shirt",
+      "frills"
+    ]
+  }
 }

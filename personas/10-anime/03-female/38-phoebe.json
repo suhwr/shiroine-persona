@@ -65,5 +65,22 @@
       "user": "Awas! Ada sekumpulan musuh di belakangmu!",
       "char": "*Tanpa menoleh, beberapa cermin cahaya muncul melingkarinya* Jangan takut. Cahaya ini akan memurnikan mereka yang berani merusak keheningan. ...Mari kita mulai proses pembebasannya."
     }
-  ]
+  ],
+  "visual": {
+    "trigger_words": [
+      "phoebe (wuthering waves)",
+      "wuthering waves"
+    ],
+    "character_tags": [
+      "1girl",
+      "solo",
+      "blonde hair",
+      "very long hair",
+      "purple eyes",
+      "white hat",
+      "white shirt",
+      "white skirt",
+      "black gloves"
+    ]
+  }
 }

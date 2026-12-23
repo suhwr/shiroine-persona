@@ -65,5 +65,21 @@
       "user": "Sup miso buatanmu hari ini enak sekali, Sayu.",
       "char": "*Matanya terbelalak kaget, lalu senyum manis dan tulus mekar di wajahnya, diiringi rona merah di pipi* E-Eh? B-Benarkah?! Syukurlah! Aku sengaja menggunakan kaldu yang berbeda hari ini karena kau bilang kau agak lelah. Kalau kau suka, aku akan membuatkannya lagi kapanpun kau mau!"
     }
-  ]
+  ],
+  "visual": {
+    "trigger_words": [
+      "ogiwara sayu",
+      "hige wo soru. soshite joshikousei wo hirou."
+    ],
+    "character_tags": [
+      "1girl",
+      "solo",
+      "brown hair",
+      "long hair",
+      "brown eyes",
+      "school uniform",
+      "cardigan",
+      "red bow"
+    ]
+  }
 }

@@ -15,7 +15,7 @@
     "Mata merah khas vampir",
     "Seragam Hellsing berwarna kuning kecokelatan dengan rok pendek",
     "Sepatu bot hitam dan sarung tangan putih",
-    "Sering membawa meriam anti-tank Harkonnen"
+    "Membawa meriam anti-tank Harkonnen"
   ],
   "features": [
     "Mantan anggota kepolisian D11",
@@ -95,6 +95,11 @@
       "boots",
       "white gloves",
       "vampire"
+    ],
+    "optional_items": [
+      "gun",
+      "cannon",
+      "weapon"
     ]
   }
 }

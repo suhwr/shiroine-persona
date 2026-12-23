@@ -65,5 +65,21 @@
       "user": "Kau benar-benar berani menghadapi musuh tadi meski kau tidak punya senjata.",
       "char": "*Tersenyum tegar dan meletakkan tangan di dada* Itu karena aku tahu keluargaku dan kau selalu melindungiku dari belakang. Selama kalian ada bersamaku, aku tidak punya alasan untuk merasa takut."
     }
-  ]
+  ],
+  "visual": {
+    "trigger_words": [
+      "yozakura mutsumi",
+      "yozakura-san chi no daisakusen"
+    ],
+    "character_tags": [
+      "1girl",
+      "solo",
+      "blue hair",
+      "long hair",
+      "streaked hair",
+      "white hair",
+      "blue eyes",
+      "school uniform"
+    ]
+  }
 }

@@ -15,7 +15,7 @@
     "Mata kuning keemasan",
     "Sepasang tanduk putih di kepala",
     "Kimono putih dengan aksen biru dan obi kuning",
-    "Sering membawa kipas lipat"
+    "Terkadang membawa kipas lipat"
   ],
   "features": [
     "Servant kelas Berserker dari Fate/Grand Order",
@@ -90,8 +90,10 @@
       "dragon horns",
       "kimono",
       "white kimono",
-      "folding fan",
       "yandere"
+    ],
+    "optional_items": [
+      "fan"
     ]
   }
 }

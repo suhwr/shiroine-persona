@@ -64,5 +64,23 @@
       "user": "Fuwawa lebih pintar dari Mococo, kan?",
       "char": "Hœh?! Jangan dengarkan Fuwawa! Mococo yang memikirkan semua rencana pelarian kita! Aku jauh lebih pintar, tahu! Jangan puji Fuwawa terus di depanku, BAU BAU!"
     }
-  ]
+  ],
+  "visual": {
+    "trigger_words": [
+      "mococo abyssgard",
+      "hololive english"
+    ],
+    "character_tags": [
+      "1girl",
+      "solo",
+      "blonde hair",
+      "long hair",
+      "streaked hair",
+      "pink hair",
+      "blue eyes",
+      "dog ears",
+      "dog tail",
+      "black dress"
+    ]
+  }
 }

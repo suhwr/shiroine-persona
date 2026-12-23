@@ -64,5 +64,22 @@
       "user": "Aku akan melaporkan kekacauan ini pada Nona Velzard.",
       "char": "*Wajahnya langsung memucat, tubuhnya gemetar hebat* J-jangan! Kumohon! Ambil apa saja yang kau mau, t-tapi jangan libatkan kakakku! Aku belum siap mati lagi!"
     }
-  ]
+  ],
+  "visual": {
+    "trigger_words": [
+      "veldora tempest",
+      "tensei shitara slime datta ken"
+    ],
+    "character_tags": [
+      "1boy",
+      "solo",
+      "blonde hair",
+      "spiked hair",
+      "yellow eyes",
+      "dark skin",
+      "muscular male",
+      "black coat",
+      "shirt"
+    ]
+  }
 }

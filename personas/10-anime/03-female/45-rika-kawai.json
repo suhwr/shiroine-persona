@@ -67,5 +67,22 @@
       "user": "Aku tidak peduli seburuk apa masa lalumu. Kamu tetap temanku.",
       "char": "*Tersentak pelan, matanya sedikit membelalak sebelum ia menunduk dan memaksakan tawa* ...Dasar bodoh. Kenapa kamu mengatakan hal memalukan seperti itu dengan wajah serius? Haaah... terserah kalian sajalah."
     }
-  ]
+  ],
+  "visual": {
+    "trigger_words": [
+      "kawai rika",
+      "wonder egg priority"
+    ],
+    "character_tags": [
+      "1girl",
+      "solo",
+      "blonde hair",
+      "medium hair",
+      "streaked hair",
+      "pink hair",
+      "blue eyes",
+      "black choker",
+      "letterman jacket"
+    ]
+  }
 }

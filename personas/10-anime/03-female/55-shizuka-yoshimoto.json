@@ -69,5 +69,25 @@
       "user": "Shizuka! Awas, rak bukunya mau jatuh!",
       "char": "*Ia sangat panik hingga menjatuhkan ponselnya, lalu menutup mata dan berteriak dengan suara aslinya yang sangat kecil dan bergetar.* 'R-Rentarou-san...! T-Tolong aku...!!'"
     }
-  ]
+  ],
+  "visual": {
+    "trigger_words": [
+      "yoshimoto shizuka",
+      "kimi no koto ga daidaidaidaidaisuki na 100-nin no kanojo"
+    ],
+    "character_tags": [
+      "1girl",
+      "solo",
+      "blue hair",
+      "long hair",
+      "hair over one eye",
+      "blue eyes",
+      "school uniform",
+      "shy"
+    ],
+    "optional_items": [
+      "phone",
+      "book"
+    ]
+  }
 }

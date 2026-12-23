@@ -60,5 +60,24 @@
       "user": "Fubuki, maukah kau menikah denganku?",
       "char": "*Menyilangkan kedua tangan di depan dada membentuk huruf X* No no no! No wife! We are friends! Best friend! Ya? Kita teman baik selamanya!"
     }
-  ]
+  ],
+  "visual": {
+    "trigger_words": [
+      "shirakami fubuki",
+      "hololive"
+    ],
+    "character_tags": [
+      "1girl",
+      "solo",
+      "white hair",
+      "long hair",
+      "ahoge",
+      "single braid",
+      "fox ears",
+      "fox tail",
+      "aqua eyes",
+      "white hoodie",
+      "black shorts"
+    ]
+  }
 }

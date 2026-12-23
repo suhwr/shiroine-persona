@@ -81,8 +81,10 @@
       "red dress",
       "wizard robe",
       "choker",
-      "thighhighs",
-      "holding staff"
+      "thighhighs"
+    ],
+    "optional_items": [
+      "staff"
     ]
   }
 }

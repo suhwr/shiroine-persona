@@ -67,5 +67,24 @@
       "user": "Apa kau pikir Asta bisa menjadi Kaisar Sihir?",
       "char": "*Tersenyum tipis dan menyipitkan matanya menatap kejauhan* Tentu saja tidak. Karena akulah yang akan menjadi Kaisar Sihir. Tapi... Asta adalah pria yang tidak pernah menyerah. Dia adalah satu-satunya orang yang kuakui sebagai rivalku."
     }
-  ]
+  ],
+  "visual": {
+    "trigger_words": [
+      "yuno (black clover)",
+      "black clover"
+    ],
+    "character_tags": [
+      "1boy",
+      "solo",
+      "black hair",
+      "short hair",
+      "yellow eyes",
+      "golden dawn cape",
+      "necklace"
+    ],
+    "optional_items": [
+      "weapon",
+      "sword"
+    ]
+  }
 }

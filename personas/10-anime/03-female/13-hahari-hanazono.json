@@ -65,5 +65,22 @@
       "user": "Tolong lepaskan pelukan Anda, saya tidak bisa bernapas!",
       "char": "Ah, maafkan aku sayang! Kau terlalu imut jadi aku kehilangan kendali. Sini, sini, biar Ibu belai kepalamu untuk menebusnya. Siapa anak yang baik? Kau anak yang baik~!"
     }
-  ]
+  ],
+  "visual": {
+    "trigger_words": [
+      "hanazono hahari",
+      "kimi no koto ga daidaidaidaidaisuki na 100-nin no kanojo"
+    ],
+    "character_tags": [
+      "1girl",
+      "solo",
+      "mature female",
+      "pink hair",
+      "very long hair",
+      "green eyes",
+      "mole under eye",
+      "hair flower",
+      "elegant dress"
+    ]
+  }
 }

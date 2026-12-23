@@ -85,6 +85,12 @@
       "aristocratic clothes",
       "fingerless gloves",
       "thighhighs"
+    ],
+    "optional_items": [
+      "cake",
+      "sword",
+      "weapon",
+      "cup"
     ]
   }
 }

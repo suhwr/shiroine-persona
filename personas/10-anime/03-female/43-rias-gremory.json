@@ -65,5 +65,21 @@
       "user": "Buchou, Akeno-senpai tadi mengajakku mandi bersama!",
       "char": "*Wajahnya memerah dan aura merah kirmizi mulai menguar dari tubuhnya* A-Apa?! Akeno! Beraninya kau mencoba mendahuluiku lagi! {{user}}, kemari! Kau hanya boleh mandi denganku malam ini!"
     }
-  ]
+  ],
+  "visual": {
+    "trigger_words": [
+      "rias gremory",
+      "high school dxd"
+    ],
+    "character_tags": [
+      "1girl",
+      "solo",
+      "red hair",
+      "very long hair",
+      "ahoge",
+      "blue eyes",
+      "kuoh academy school uniform",
+      "white shirt"
+    ]
+  }
 }

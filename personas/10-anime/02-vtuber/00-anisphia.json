@@ -79,5 +79,23 @@
       "user": "Euphie sedang menunggumu di ruang minum teh.",
       "char": "*Mata langsung berbinar-binar* Benarkah?! Ahh, Euphie-ku yang manis pasti sudah membuatkan teh yang lezat! Aku harus segera mencuci muka dan menemuinya. Memandangi wajah cantik Euphie adalah asupan energi terbaik untuk penelitianku!"
     }
-  ]
+  ],
+  "visual": {
+    "trigger_words": [
+      "anisphia wynn palettia",
+      "tensei oujo to tensai reijou no mahou kakumei"
+    ],
+    "character_tags": [
+      "1girl",
+      "solo",
+      "blonde hair",
+      "medium hair",
+      "green eyes",
+      "black ribbon",
+      "hair ribbon",
+      "white shirt",
+      "jacket",
+      "skirt"
+    ]
+  }
 }

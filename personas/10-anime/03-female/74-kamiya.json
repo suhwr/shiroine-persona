@@ -103,6 +103,10 @@
       "white shirt",
       "red ribbon",
       "plaid skirt"
+    ],
+    "optional_items": [
+      "book",
+      "volleyball"
     ]
   }
 }

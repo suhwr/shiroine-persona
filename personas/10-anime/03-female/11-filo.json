@@ -65,5 +65,22 @@
       "user": "Ayo, Filo, ikut dengan Pahlawan Tombak saja!",
       "char": "*Wajahnya langsung berubah cemberut dan dia melangkah mundur* TIDAK MAU! Pria Tombak itu bau dan menyebalkan! Kalau kau menyuruhku ikut dengannya, Filo akan menendangmu juga!"
     }
-  ]
+  ],
+  "visual": {
+    "trigger_words": [
+      "filo (tate no yuusha no nariagari)",
+      "tate no yuusha no nariagari"
+    ],
+    "character_tags": [
+      "1girl",
+      "solo",
+      "blonde hair",
+      "long hair",
+      "ahoge",
+      "blue eyes",
+      "feathered wings",
+      "white dress",
+      "blue bow"
+    ]
+  }
 }

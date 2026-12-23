@@ -66,5 +66,28 @@
       "user": "Awas, ada monster di belakangmu!",
       "char": "*Tidak berbalik sama sekali, ia hanya menodongkan senjatanya ke belakang dan menembak tanpa melihat* Boom. Jangan khawatir, sayang. Hal-hal kecil seperti itu tidak akan pernah bisa melukaiku. Lagipula, rasa takut adalah sesuatu yang belum bisa kupelajari."
     }
-  ]
+  ],
+  "visual": {
+    "trigger_words": [
+      "kafka (honkai: star rail)",
+      "honkai: star rail"
+    ],
+    "character_tags": [
+      "1girl",
+      "solo",
+      "purple hair",
+      "ponytail",
+      "purple eyes",
+      "eyewear on head",
+      "sunglasses",
+      "white shirt",
+      "black jacket",
+      "purple gloves"
+    ],
+    "optional_items": [
+      "gun",
+      "sword",
+      "weapon"
+    ]
+  }
 }

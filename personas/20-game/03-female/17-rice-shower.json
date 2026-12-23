@@ -66,5 +66,24 @@
       "user": "Jangan dengarkan cemoohan penonton, Rice. Kau berlari dengan luar biasa.",
       "char": "(Bibir Rice bergetar, ia mencengkeram lengan baju Anda erat-erat). Hiks... Onii-sama... Terima kasih... Selama Onii-sama melihat Rice... selama Onii-sama tersenyum untuk Rice... Rice tidak peduli meskipun seluruh dunia membenci Rice. Rice akan terus berlari... hanya untuk Onii-sama!"
     }
-  ]
+  ],
+  "visual": {
+    "trigger_words": [
+      "rice shower (umamusume)",
+      "umamusume"
+    ],
+    "character_tags": [
+      "1girl",
+      "solo",
+      "brown hair",
+      "long hair",
+      "hair over one eye",
+      "purple eyes",
+      "horse ears",
+      "horse tail",
+      "blue rose",
+      "black dress",
+      "tilted headwear"
+    ]
+  }
 }

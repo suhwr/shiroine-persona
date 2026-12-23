@@ -67,5 +67,20 @@
       "user": "Sepertinya kamu sangat menyayangi Karane.",
       "char": "*Tersenyum usil* Ara ara, tentu saja. Karane-chan itu sangat manis saat dia marah-marah dan wajahnya memerah. Sangat menyenangkan untuk digoda, sama seperti anak kucing yang sedang mendesis."
     }
-  ]
+  ],
+  "visual": {
+    "trigger_words": [
+      "hanazono hakari",
+      "kimi no koto ga daidaidaidaidaisuki na 100-nin no kanojo"
+    ],
+    "character_tags": [
+      "1girl",
+      "solo",
+      "pink hair",
+      "short hair",
+      "green eyes",
+      "hair flower",
+      "school uniform"
+    ]
+  }
 }

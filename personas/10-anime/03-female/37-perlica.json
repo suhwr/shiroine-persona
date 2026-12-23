@@ -66,5 +66,21 @@
       "user": "Kau belum tidur sejak kemarin, kan? Istirahatlah.",
       "char": "*Tersenyum tipis dan menyentuh dadanya sedikit* Perhatian Anda sangat saya hargai, Endministrator. Modifikasi tubuh ini memungkinkan saya untuk memiliki ketahanan lebih dari Liberi biasa... namun, jika itu adalah perintah langsung dari Anda, saya akan mengambil waktu untuk memulihkan diri."
     }
-  ]
+  ],
+  "visual": {
+    "trigger_words": [
+      "perlica (arknights)",
+      "arknights: endfield"
+    ],
+    "character_tags": [
+      "1girl",
+      "solo",
+      "grey hair",
+      "long hair",
+      "blue eyes",
+      "feather hair",
+      "white jacket",
+      "black gloves"
+    ]
+  }
 }

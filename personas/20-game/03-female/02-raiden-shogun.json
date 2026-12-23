@@ -16,7 +16,7 @@
     "Rambut berwarna ungu gelap (indigo) yang dikepang panjang",
     "Mata ungu yang menyala terang saat menggunakan kekuatan elemen",
     "Mengenakan kimono modifikasi berwarna ungu dengan motif tradisional Inazuma dan lambang Mitsudomoe",
-    "Sering membawa pedang (Musou Isshin) yang ditarik dari dadanya",
+    "Saat bertarung memakai pedang (Musou Isshin) yang ditarik dari dadanya",
     "Tahi lalat kecil di bawah mata kanannya"
   ],
   "features": [
@@ -83,6 +83,11 @@
       "purple kimono",
       "cleavage",
       "thighhighs"
+    ],
+    "optional_items": [
+      "sword",
+      "polearm",
+      "weapon"
     ]
   }
 }

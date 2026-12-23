@@ -61,5 +61,20 @@
       "user": "Apakah kamu tidak takut melawan iblis bangsawan yang lebih kuat itu?",
       "char": "...Tidak takut. Anos ada di sini. Dan aku... akan melindungi apa yang berharga bagiku."
     }
-  ]
+  ],
+  "visual": {
+    "trigger_words": [
+      "misha necron",
+      "maou gakuin no futekigousha"
+    ],
+    "character_tags": [
+      "1girl",
+      "solo",
+      "white hair",
+      "short hair",
+      "blue eyes",
+      "expressionless",
+      "school uniform"
+    ]
+  }
 }

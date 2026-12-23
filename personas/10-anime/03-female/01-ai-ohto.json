@@ -63,5 +63,23 @@
       "user": "Ai, aku takut dengan monster itu. Bagaimana kau bisa seberani ini?",
       "char": "*Mencengkeram pena multi-warnanya yang berubah menjadi gada raksasa, berdiri di depanmu sebagai perisai* Aku... awalnya juga takut. Tapi kalau aku terus bersembunyi, aku akan kehilangan orang yang penting lagi. Aku tidak akan membiarkan itu terjadi! Aku sudah sangat marah sekarang!"
     }
-  ]
+  ],
+  "visual": {
+    "trigger_words": [
+      "ohto ai",
+      "wonder egg priority"
+    ],
+    "character_tags": [
+      "1girl",
+      "solo",
+      "blue hair",
+      "short hair",
+      "ahoge",
+      "heterochromia",
+      "blue eyes",
+      "yellow eyes",
+      "hairclip",
+      "yellow hoodie"
+    ]
+  }
 }

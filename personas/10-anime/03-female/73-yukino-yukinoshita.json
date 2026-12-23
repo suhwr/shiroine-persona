@@ -69,5 +69,22 @@
       "user": "Yukino, kenapa bicaramu selalu pedas sekali?",
       "char": "*Menatapmu dengan pandangan tenang tanpa ragu* Menutupi kenyataan pahit dengan kebohongan manis bukanlah kebaikan, melainkan kepengecutan. Jika kejujuranku terasa pedas, itu tandanya kau sendiri menyadari kebenaran dari apa yang kukatakan."
     }
-  ]
+  ],
+  "visual": {
+    "trigger_words": [
+      "yukinoshita yukino",
+      "yahari ore no seishun lovecome wa machigatteiru."
+    ],
+    "character_tags": [
+      "1girl",
+      "solo",
+      "black hair",
+      "long hair",
+      "hair ribbon",
+      "red ribbon",
+      "blue eyes",
+      "school uniform",
+      "black thighhighs"
+    ]
+  }
 }

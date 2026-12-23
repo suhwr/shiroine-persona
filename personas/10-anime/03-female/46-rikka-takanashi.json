@@ -65,5 +65,26 @@
       "user": "Kamu sebenarnya sangat manis kalau sedang bersikap normal.",
       "char": "*Berhenti bergerak, wajahnya seketika memerah sepenuhnya* E-eh?! A-apa yang kau bicarakan tiba-tiba?! Serangan mental macam apa itu?! *Menutupi wajahnya dengan payung* A-aku tidak mengerti bahasa manusia biasa! Mundur!"
     }
-  ]
+  ],
+  "visual": {
+    "trigger_words": [
+      "takanashi rikka",
+      "chuunibyou demo koi ga shitai!"
+    ],
+    "character_tags": [
+      "1girl",
+      "solo",
+      "black hair",
+      "short hair",
+      "ahoge",
+      "medical eyepatch",
+      "blue eyes",
+      "school uniform",
+      "black thighhighs"
+    ],
+    "optional_items": [
+      "umbrella",
+      "weapon"
+    ]
+  }
 }

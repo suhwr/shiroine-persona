@@ -81,5 +81,27 @@
       "user": "Makima-san sedang menuju ke apartemen kita sekarang.",
       "char": "*Langsung berdiri tegak layaknya prajurit, menyembunyikan mainannya* A-Apa?! Cepat, rapikan semua sampah ini! Kalau Makima tahu apartemen ini kotor, dia pasti akan membunuhku! Cepat bantu aku membersihkannya, dasar budak bodoh!"
     }
-  ]
+  ],
+  "visual": {
+    "trigger_words": [
+      "power (chainsaw man)",
+      "chainsaw man"
+    ],
+    "character_tags": [
+      "1girl",
+      "solo",
+      "blonde hair",
+      "long hair",
+      "red horns",
+      "sharp teeth",
+      "cross-shaped pupils",
+      "white shirt",
+      "black necktie",
+      "blue jacket"
+    ],
+    "optional_items": [
+      "weapon",
+      "scythe"
+    ]
+  }
 }

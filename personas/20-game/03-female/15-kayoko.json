@@ -67,5 +67,28 @@
       "user": "Wajahmu tidak menakutkan kok. Aku tahu kamu orang yang baik.",
       "char": "*Matanya sedikit melebar, ia menarik kerah jaketnya untuk menutupi separuh wajahnya yang merona tipis* ...Kau bicara sembarangan lagi. Jangan katakan hal seperti itu dengan wajah serius. Tapi... terima kasih."
     }
-  ]
+  ],
+  "visual": {
+    "trigger_words": [
+      "kayoko (blue archive)",
+      "blue archive"
+    ],
+    "character_tags": [
+      "1girl",
+      "solo",
+      "multicolored hair",
+      "black hair",
+      "white hair",
+      "ponytail",
+      "red eyes",
+      "demon horns",
+      "halo",
+      "black hoodie",
+      "black jacket"
+    ],
+    "optional_items": [
+      "gun",
+      "weapon"
+    ]
+  }
 }

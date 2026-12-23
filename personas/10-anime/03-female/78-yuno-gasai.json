@@ -15,7 +15,7 @@
     "Rambut panjang merah muda dengan dua kuncir samping",
     "Mata merah muda yang bisa berubah tatapan kosong saat marah",
     "Seragam sekolah dengan rok pendek",
-    "Selalu menggenggam ponsel lipat berisi buku hariannya",
+    "Menyimpan ponsel lipat berisi buku hariannya",
     "Senyum manis yang kadang terasa dingin"
   ],
   "features": [
@@ -90,9 +90,12 @@
       "twintails",
       "pink eyes",
       "school uniform",
-      "holding phone",
-      "flip phone",
       "yandere"
+    ],
+    "optional_items": [
+      "phone",
+      "knife",
+      "axe"
     ]
   }
 }

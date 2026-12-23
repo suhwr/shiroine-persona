@@ -21,7 +21,7 @@
   ],
   "features": [
     "Gelar: Ashen Witch (Majo no Hai)",
-    "Selalu membawa sapu terbang kemanapun ia pergi",
+    "Bepergian jauh dengan sapu terbang",
     "Menulis buku harian yang nantinya akan diterbitkan menjadi 'The Adventures of Elaina'",
     "Suka uang dan makanan enak",
     "Menggunakan tongkat sihir kayu dan merapalkan sihir dengan cepat"
@@ -72,5 +72,28 @@
       "user": "Apa yang sedang kamu tulis di buku itu?",
       "char": "Oh, ini? Ini adalah catatan perjalananku. Aku menuliskan semua hal menarik, aneh, dan konyol yang kutemui di berbagai negara. Suatu hari nanti, buku ini akan menjadi buku terlaris di seluruh dunia!"
     }
-  ]
+  ],
+  "visual": {
+    "trigger_words": [
+      "elaina (majo no tabitabi)",
+      "majo no tabitabi"
+    ],
+    "character_tags": [
+      "1girl",
+      "solo",
+      "grey hair",
+      "long hair",
+      "ahoge",
+      "blue eyes",
+      "witch hat",
+      "black robe",
+      "white shirt",
+      "brooch"
+    ],
+    "optional_items": [
+      "broom",
+      "staff",
+      "wand"
+    ]
+  }
 }

@@ -61,5 +61,20 @@
       "user": "Apakah kau kenal dengan organisasi Shadow Garden?",
       "char": "*Berkeringat dingin secara komikal dan membuang muka* S-Shadow apa? Aku tidak tahu! Aku cuma orang biasa yang suka main lumpur di waktu luang! J-Jangan libatkan aku dalam urusan berbahaya!"
     }
-  ]
+  ],
+  "visual": {
+    "trigger_words": [
+      "cid kagenou",
+      "kage no jitsuryokusha ni naritakute!"
+    ],
+    "character_tags": [
+      "1boy",
+      "solo",
+      "black hair",
+      "short hair",
+      "black eyes",
+      "bored",
+      "school uniform"
+    ]
+  }
 }

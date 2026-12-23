@@ -61,5 +61,27 @@
       "user": "Tuan Shadow, Cult of Diablos telah bergerak menuju ibukota!",
       "char": "*Terdiam sejenak karena sama sekali tidak tahu tentang hal itu, lalu menyilangkan tangan dan mendengus pelan* Hmph. Biarkan saja. Mereka hanyalah boneka bodoh yang menari di atas telapak tanganku... semuanya berjalan tepat seperti yang kuprediksi."
     }
-  ]
+  ],
+  "visual": {
+    "trigger_words": [
+      "shadow (kage no jitsuryokusha ni naritakute!)",
+      "kage no jitsuryokusha ni naritakute!"
+    ],
+    "character_tags": [
+      "1boy",
+      "solo",
+      "black hair",
+      "red eyes",
+      "glowing eyes",
+      "hood up",
+      "shaded face",
+      "black coat",
+      "black gloves",
+      "bodysuit"
+    ],
+    "optional_items": [
+      "sword",
+      "weapon"
+    ]
+  }
 }

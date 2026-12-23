@@ -198,6 +198,15 @@
           "type": "string",
           "minLength": 1,
           "description": "Custom negative prompt additions for this character"
+        },
+        "optional_items": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "Signature props shown in images only when the user asks for them (e.g. ['baguette'])"
         }
       }
     },

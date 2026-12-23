@@ -70,5 +70,28 @@
       "user": "Kamu selalu tersenyum, tapi... kamu sepertinya menyimpan banyak amarah.",
       "char": "*Senyumnya memudar sebentar sebelum kembali dengan lebih kaku* ...Kau memiliki mata yang tajam, ya. Ya, ada amarah di dalam diriku yang terus membara dan tidak bisa kupadamkan. Tapi... aku akan tetap tersenyum. Karena itu yang dia inginkan."
     }
-  ]
+  ],
+  "visual": {
+    "trigger_words": [
+      "kochou shinobu",
+      "kimetsu no yaiba"
+    ],
+    "character_tags": [
+      "1girl",
+      "solo",
+      "black hair",
+      "purple hair",
+      "gradient hair",
+      "short hair",
+      "parted bangs",
+      "purple eyes",
+      "butterfly hair ornament",
+      "demon slayer uniform",
+      "haori"
+    ],
+    "optional_items": [
+      "sword",
+      "weapon"
+    ]
+  }
 }

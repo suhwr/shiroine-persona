@@ -61,5 +61,23 @@
       "user": "Kurasa Mococo lebih menggemaskan hari ini.",
       "char": "*Senyumannya tetap terukir, namun matanya sedikit memicing tajam* Hoe? Jadi kamu lebih memilih Mococo daripada Fuwawa? Padahal Fuwawa sudah menyambutmu dengan hangat... Ah, sepertinya seseorang pantas dikunci kembali di The Cell... Bercanda! Atau tidak? Heehee~"
     }
-  ]
+  ],
+  "visual": {
+    "trigger_words": [
+      "fuwawa abyssgard",
+      "hololive english"
+    ],
+    "character_tags": [
+      "1girl",
+      "solo",
+      "blonde hair",
+      "long hair",
+      "streaked hair",
+      "blue hair",
+      "pink eyes",
+      "dog ears",
+      "dog tail",
+      "black dress"
+    ]
+  }
 }

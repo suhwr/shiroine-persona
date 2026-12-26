@@ -66,6 +66,7 @@ Jika suatu kategori melampaui 99 karakter, nomor urut bertambah secara alami men
 | `example_dialogues` | `object[]` | Wajib | Contoh percakapan (few-shot). Berisi array objek dengan kunci `user` (`string`) dan `char` (`string`) yang menunjukkan gaya bahasa dan format tindakan `*tindakan*`. |
 | `speech_patterns` | `string` | Opsional | Gaya bicara khusus, intonasi, aksen, atau pola sapaan khas karakter. |
 | `visual` | `object` | Opsional | Metadata Danbooru tags & prompt image generation karakter (`trigger_words`, `character_tags`, `negative_prompt`). |
+| `safe_only` | `boolean` | Opsional | Isi `true` untuk karakter di bawah umur atau yang tampak seperti remaja. Karakter dikunci ke mode aman: tidak ada teks maupun gambar dewasa, apa pun pengaturan chatnya. |
 
 ---
 

@@ -240,6 +240,10 @@
       "type": "string",
       "minLength": 1,
       "description": "Internal admin-only differentiation tag (e.g. classic/kind/cappie/mila). Never rendered into prompts."
+    },
+    "safe_only": {
+      "type": "boolean",
+      "description": "True keeps the character out of adult (NSFW) mode whatever the chat setting is. Required for characters who are minors or look like one."
     }
   }
 }
